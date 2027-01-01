@@ -1,13 +1,13 @@
 {
-  "last": 1798660800000,
+  "last": 1798747200000,
   "position": null,
   "realized_pnl": 0.0,
   "fees": 0.0,
   "events": [],
-  "last_check": "2026-12-31T16:26:38.524276+00:00",
+  "last_check": "2027-01-01T16:43:46.715541+00:00",
   "status": "WAIT",
   "data_source": "Binance official USD-M futures daily/monthly archive (delayed)",
   "data_delay_warning": "Daily archives are published next day; not live execution",
-  "last_price": 49979.7,
-  "last_candle": 1798660800000
+  "last_price": 49360.3,
+  "last_candle": 1798747200000
 }
